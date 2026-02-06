@@ -8,12 +8,12 @@
     // Meta data for display purposes:
     "meta": {
         // label: name of the plugin as displayed, should be short
-        "label": "Example Acme Corp custom legacy plugin",
+        "label": "Acme Corp's custom IBM Mainframe (z/OS) / DB2 [LEGACY!]",
 
         // description: longer string to help end users understand what this plugin does
         "description": "I only support Python versions that became deprecated 10-15 years ago!",
 
-        "author": "admin",
+        "author": "Tim H",
 
         // icon: must be one of the FontAwesome 3.2.1 icons, complete list here at https://fontawesome.com/v3.2.1/icons/
         "icon": "icon-puzzle-piece",
