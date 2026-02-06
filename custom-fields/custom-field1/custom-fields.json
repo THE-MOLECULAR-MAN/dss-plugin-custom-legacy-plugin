@@ -1,0 +1,40 @@
+// This file is the descriptor for the Custom Fields custom-field1
+{
+    "meta": {
+        // label: name of the custom fiels group as displayed, should be short
+        "label": "Custom fields custom-field1",
+
+        // description: longer string to help end users understand what these field describe
+        "description": "",
+
+        // icon: must be one of the FontAwesome 3.2.1 icons, complete list here at https://fontawesome.com/v3.2.1/icons/
+        "icon": "icon-puzzle-piece"
+    },
+    "customFields": [
+        {
+            "applyToObjects": {
+                "mode": "SOME",
+                "includedObjectTypes": ["PROJECT", "DATASET", "CONNECTION"]
+            },
+            "field": {
+                "name": "contains_personal_data",
+                "type": "SELECT",
+                "defaultValue": "UNSURE",
+                "selectChoices": [
+                    {
+                        "value": "YES",
+                        "label": "Yes it does"
+                    },
+                    {
+                        "value": "UNSURE",
+                        "label": "Not sure if"
+                    },
+                    {
+                        "value": "NO",
+                        "label": "No it does not"
+                    }
+                ]
+            }
+        }
+    ]
+}
