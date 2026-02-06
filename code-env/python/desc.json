@@ -1,11 +1,12 @@
 {
   "acceptedPythonInterpreters": [
+    "PYTHON30",
+    "PYTHON31",
+    "PYTHON32",
+    "PYTHON33",
+    "PYTHON34",
+    "PYTHON35",
     "PYTHON36",
-    "PYTHON37",
-    "PYTHON38",
-    "PYTHON39",
-    "PYTHON310",
-    "PYTHON311"
   ],
   "corePackagesSet": "AUTO",
   "forceConda": false,
