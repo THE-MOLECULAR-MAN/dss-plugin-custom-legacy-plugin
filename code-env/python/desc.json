@@ -7,7 +7,6 @@
     "PYTHON33",
     "PYTHON34",
     "PYTHON35",
-    "PYTHON36",
   ],
   "corePackagesSet": "AUTO",
   "forceConda": false,
