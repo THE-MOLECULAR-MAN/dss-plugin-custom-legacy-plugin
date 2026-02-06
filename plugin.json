@@ -8,7 +8,7 @@
     // Meta data for display purposes:
     "meta": {
         // label: name of the plugin as displayed, should be short
-        "label": "Example custom legacy plugin",
+        "label": "Example Acme Corp custom legacy plugin",
 
         // description: longer string to help end users understand what this plugin does
         "description": "I only support Python versions that became deprecated 10-15 years ago!",
