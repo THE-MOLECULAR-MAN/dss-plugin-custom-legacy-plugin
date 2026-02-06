@@ -11,7 +11,7 @@
         "label": "Example custom legacy plugin",
 
         // description: longer string to help end users understand what this plugin does
-        "description": "I only support Python 2.7!",
+        "description": "I only support Python 2.7 to 3.5!",
 
         "author": "admin",
 
